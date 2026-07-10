@@ -197,39 +197,30 @@
                 <div class="article-sidebar-block">
                     <p class="ai-sidebar__label">Artikel Terkait</p>
                     <div class="article-related-list">
-                        <a href="{{ route('article.detail', ['slug' => '5-kesalahan-umum-saat-mengajukan-klaim-asuransi']) }}" class="article-related-item">
+                        <a href="/blog/?p=14" class="article-related-item">
                             <div class="article-related-item__img">
                                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" opacity="0.4"><path d="M10 4a6 6 0 100 12A6 6 0 0010 4z" stroke="#1B4FD8" stroke-width="1.4"/><path d="M10 8v4M10 13v.5" stroke="#1B4FD8" stroke-width="1.4" stroke-linecap="round"/></svg>
                             </div>
                             <div>
-                                <p class="article-related-item__title">5 Kesalahan Umum Saat Mengajukan Klaim Asuransi</p>
-                                <p class="article-related-item__meta">8 menit baca</p>
+                                <p class="article-related-item__title">Panduan Lengkap Mengajukan Klaim Asuransi Kesehatan Tanpa Ribet</p>
+                                <p class="article-related-item__meta">6 menit baca</p>
                             </div>
                         </a>
-                        <a href="{{ route('article.detail', ['slug' => 'bpjs-vs-asuransi-swasta']) }}" class="article-related-item">
+                        <a href="/blog/?p=12" class="article-related-item">
                             <div class="article-related-item__img">
                                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" opacity="0.4"><rect x="4" y="4" width="12" height="12" rx="2" stroke="#1B4FD8" stroke-width="1.4"/><path d="M7 10h6M10 7v6" stroke="#1B4FD8" stroke-width="1.4" stroke-linecap="round"/></svg>
                             </div>
                             <div>
-                                <p class="article-related-item__title">BPJS vs Asuransi Swasta: Mana yang Lebih Menguntungkan?</p>
-                                <p class="article-related-item__meta">12 menit baca</p>
+                                <p class="article-related-item__title">5 Pemeriksaan Kesehatan Rutin yang Wajib Dilakukan Setiap Tahun</p>
+                                <p class="article-related-item__meta">4 menit baca</p>
                             </div>
                         </a>
-                        <a href="{{ route('article.detail', ['slug' => 'cara-memilih-asuransi-keluarga']) }}" class="article-related-item">
+                        <a href="/blog/?p=10" class="article-related-item">
                             <div class="article-related-item__img">
                                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" opacity="0.4"><path d="M10 3v14M3 10h14" stroke="#1B4FD8" stroke-width="1.4" stroke-linecap="round"/></svg>
                             </div>
                             <div>
-                                <p class="article-related-item__title">Cara Memilih Asuransi Keluarga yang Tepat di 2024</p>
-                                <p class="article-related-item__meta">6 menit baca</p>
-                            </div>
-                        </a>
-                        <a href="{{ route('article.detail', ['slug' => 'panduan-klaim-rawat-jalan']) }}" class="article-related-item">
-                            <div class="article-related-item__img">
-                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" opacity="0.4"><circle cx="10" cy="10" r="7" stroke="#1B4FD8" stroke-width="1.4"/><path d="M7 10l2 2 4-4" stroke="#1B4FD8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                            </div>
-                            <div>
-                                <p class="article-related-item__title">Panduan Lengkap Klaim Rawat Jalan Tanpa Antri</p>
+                                <p class="article-related-item__title">Cara Memilih Asuransi Kesehatan yang Tepat di Usia 30-an</p>
                                 <p class="article-related-item__meta">5 menit baca</p>
                             </div>
                         </a>
@@ -272,9 +263,9 @@
                         <span>Panduan</span>
                         <span>5 menit baca</span>
                     </div>
-                    <h3 class="article-card__title">5 Kesalahan Umum Saat Mengajukan Klaim Asuransi</h3>
+                    <h3 class="article-card__title">Panduan Lengkap Mengajukan Klaim Asuransi Kesehatan Tanpa Ribet</h3>
                     <p class="article-card__excerpt">Banyak klaim ditolak bukan karena tidak layak, melainkan karena kesalahan prosedur yang sebenarnya mudah dihindari.</p>
-                    <a href="{{ route('article.detail', ['slug' => '5-kesalahan-umum-saat-mengajukan-klaim-asuransi']) }}" class="article-card__link">Baca Selengkapnya
+                    <a href="/blog/?p=14" class="article-card__link">Baca Selengkapnya
                         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 3l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
                     </a>
                 </div>
@@ -287,12 +278,12 @@
                 </div>
                 <div class="article-card__body">
                     <div class="article-card__meta">
-                        <span>Perbandingan</span>
-                        <span>12 menit baca</span>
+                        <span>Kesehatan</span>
+                        <span>4 menit baca</span>
                     </div>
-                    <h3 class="article-card__title">BPJS vs Asuransi Swasta: Mana yang Lebih Menguntungkan di 2024?</h3>
-                    <p class="article-card__excerpt">Analisis mendalam tentang celah perlindungan BPJS dan bagaimana asuransi swasta dapat melengkapinya secara efisien.</p>
-                    <a href="{{ route('article.detail', ['slug' => 'bpjs-vs-asuransi-swasta']) }}" class="article-card__link">Baca Selengkapnya
+                    <h3 class="article-card__title">5 Pemeriksaan Kesehatan Rutin yang Wajib Dilakukan Setiap Tahun</h3>
+                    <p class="article-card__excerpt">Deteksi dini membantu menjaga kesehatan jangka panjang Anda dan keluarga.</p>
+                    <a href="/blog/?p=12" class="article-card__link">Baca Selengkapnya
                         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 3l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
                     </a>
                 </div>
@@ -305,12 +296,12 @@
                 </div>
                 <div class="article-card__body">
                     <div class="article-card__meta">
-                        <span>Tips</span>
-                        <span>6 menit baca</span>
+                        <span>Asuransi</span>
+                        <span>5 menit baca</span>
                     </div>
-                    <h3 class="article-card__title">Cara Memilih Asuransi Keluarga: Panduan Lengkap untuk Pemula</h3>
-                    <p class="article-card__excerpt">Dari memahami kebutuhan hingga membandingkan produk, ini langkah yang perlu Anda ikuti sebelum memutuskan.</p>
-                    <a href="{{ route('article.detail', ['slug' => 'cara-memilih-asuransi-keluarga']) }}" class="article-card__link">Baca Selengkapnya
+                    <h3 class="article-card__title">Cara Memilih Asuransi Kesehatan yang Tepat di Usia 30-an</h3>
+                    <p class="article-card__excerpt">Panduan lengkap memilih plan asuransi yang sesuai dengan kebutuhan dan anggaran.</p>
+                    <a href="/blog/?p=10" class="article-card__link">Baca Selengkapnya
                         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 3l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
                     </a>
                 </div>

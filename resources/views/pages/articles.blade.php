@@ -34,7 +34,7 @@
                     </div>
                     <div class="article-card__title">Cara Memilih Asuransi Kesehatan yang Tepat di Usia 30-an</div>
                     <div class="article-card__excerpt">Panduan memilih plan yang sesuai kebutuhan dan anggaran Anda.</div>
-                    <a href="{{ route('article.detail', ['slug' => 'cara-memilih-asuransi-kesehatan-usia-30-an']) }}" class="article-card__link">Baca Selengkapnya &rarr;</a>
+                    <a href="/blog/?p=10" class="article-card__link">Baca Selengkapnya &rarr;</a>
                 </div>
             </div>
 
@@ -52,7 +52,7 @@
                     </div>
                     <div class="article-card__title">5 Pemeriksaan Kesehatan Rutin yang Wajib Dilakukan Setiap Tahun</div>
                     <div class="article-card__excerpt">Deteksi dini membantu menjaga kesehatan jangka panjang.</div>
-                    <a href="{{ route('article.detail', ['slug' => 'pemeriksaan-kesehatan-rutin-tahunan']) }}" class="article-card__link">Baca Selengkapnya &rarr;</a>
+                    <a href="/blog/?p=12" class="article-card__link">Baca Selengkapnya &rarr;</a>
                 </div>
             </div>
 
@@ -70,7 +70,7 @@
                     </div>
                     <div class="article-card__title">Panduan Lengkap Mengajukan Klaim Asuransi Kesehatan Tanpa Ribet</div>
                     <div class="article-card__excerpt">Kenali alur dan dokumen yang diperlukan agar klaim lebih lancar.</div>
-                    <a href="{{ route('article.detail', ['slug' => 'panduan-klaim-asuransi-kesehatan']) }}" class="article-card__link">Baca Selengkapnya &rarr;</a>
+                    <a href="/blog/?p=14" class="article-card__link">Baca Selengkapnya &rarr;</a>
                 </div>
             </div>
         </div>

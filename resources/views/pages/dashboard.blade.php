@@ -17,7 +17,7 @@
             <div class="dashboard-hero__head">
                 <div>
                     <div class="dashboard-kicker">Dashboard User</div>
-                    <h1>Selamat datang kembali, Andi Wirawan</h1>
+                    <h1>Selamat datang kembali, <br> Jake Shim</h1>
                     <p>Ini adalah ringkasan dummy account Medicova untuk melihat aktivitas, status polis, dan pintasan fitur utama.</p>
                 </div>
 
